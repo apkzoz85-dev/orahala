@@ -6,9 +6,9 @@ export const site = {
   url: "https://www.ora-projects.org", // ← بدون / في الآخر
   agency: "Grandeur Spaces",
 
-  phoneIntl: "+201062890717",
-  phoneDisplay: "01062890717",
-  whatsapp: "201062890717",
+  phoneIntl: "+201119436202",
+  phoneDisplay: "01119436202",
+  whatsapp: "201119436202",
   email: "leads@ora-projects.org",
 
   web3forms: process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "80949c82-8f82-443c-b11d-86a318a43c79",
